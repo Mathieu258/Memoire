@@ -1,0 +1,6 @@
+{
+  "name": "StageMEF - Gestion des Stages",
+  "description": "Plateforme de dématérialisation et de gestion des stages au Ministère des Finances du Bénin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

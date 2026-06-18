@@ -1,0 +1,10 @@
+Options -MultiViews
+RewriteEngine On
+RewriteBase /mef-stages/backend/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+# Ligne à ajouter — permet à PHP de recevoir le header Authorization
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
